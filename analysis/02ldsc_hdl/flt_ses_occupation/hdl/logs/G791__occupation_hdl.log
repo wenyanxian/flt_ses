@@ -1,0 +1,28 @@
+
+HDL: High-definition likelihood inference of genetic correlations and
+heritabilities (HDL)
+Version 1.4.3 (2026-03-15) installed
+Author: Zheng Ning, Xia Shen
+Maintainer: Ao Lan <lanao@mail2.sysu.edu.cn>, Yuying Li <yuying.li@ki.se>, Zheng Ning <zheng.ning@ki.se>
+Tutorial: https://github.com/zhenin/HDL
+Use citation("HDL") to know how to cite this work.
+
+Analysis starts on Sun Dec  6 07:17:45 2026 
+0  SNPs were removed in GWAS 1 due to missing N or missing test statistic.  
+0  SNPs were removed in GWAS 2 due to missing N or missing test statistic.  
+1002561 out of 1029876 (97.35%) SNPs in reference panel are available in GWAS 1.  
+1026425 out of 1029876 (99.66%) SNPs in reference panel are available in GWAS 2.  
+Warning: More than 1% SNPs in reference panel are missed in GWAS 1. This may generate bias in estimation. Please make sure that you are using correct reference panel.  
+
+Integrating piecewise results 
+Continuing computing standard error with jackknife 
+
+
+Heritability of phenotype 1:  0.1242 (0.005) 
+Heritability of phenotype 2:  0.1147 (0.0038) 
+Genetic Covariance:  0.0366 (0.0021) 
+Genetic Correlation:  0.3065 (0.0226) 
+P:  5.46e-42 
+
+Analysis finished at Sun Dec  6 07:24:12 2026 
+The results were saved to D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/flt_ses_occupation/hdl/logs/G791__occupation_hdl.log

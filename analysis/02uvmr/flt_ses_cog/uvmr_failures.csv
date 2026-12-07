@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G710,ses/cog,forward,flt/G710,ses/cog,24,ses/cog,uvmr,G710,cog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G713,ses/cog,forward,flt/G713,ses/cog,27,ses/cog,uvmr,G713,cog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G715,ses/cog,forward,flt/G715,ses/cog,29,ses/cog,uvmr,G715,cog,flt,ses,26,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G744,ses/cog,forward,flt/G744,ses/cog,58,ses/cog,uvmr,G744,cog,flt,ses,1126,4,4,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G800,ses/cog,forward,flt/G800,ses/cog,114,ses/cog,uvmr,G800,cog,flt,ses,12,2,2,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G839,ses/cog,forward,flt/G839,ses/cog,153,ses/cog,uvmr,G839,cog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G844,ses/cog,forward,flt/G844,ses/cog,158,ses/cog,uvmr,G844,cog,flt,ses,202,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G858,ses/cog,forward,flt/G858,ses/cog,172,ses/cog,uvmr,G858,cog,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G861,ses/cog,forward,flt/G861,ses/cog,175,ses/cog,uvmr,G861,cog,flt,ses,760,4,4,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G866,ses/cog,forward,flt/G866,ses/cog,180,ses/cog,uvmr,G866,cog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G869,ses/cog,forward,flt/G869,ses/cog,183,ses/cog,uvmr,G869,cog,flt,ses,34,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G871,ses/cog,forward,flt/G871,ses/cog,185,ses/cog,uvmr,G871,cog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.

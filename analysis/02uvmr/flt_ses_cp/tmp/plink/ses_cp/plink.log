@@ -1,0 +1,97 @@
+PLINK v1.9.0 64-bit (27 Sep 2026)
+Options in effect:
+  --bfile D:/data/ldref/opengwas/1kg.v3/EUR
+  --clump D:/projects/flt_ses/analysis/02uvmr/flt_ses_cp/tmp/plink/ses_cp/plink.tsv
+  --clump-kb 10000
+  --clump-p1 5e-08
+  --clump-p2 1
+  --clump-r2 0.001
+  --memory 4096
+  --out D:/projects/flt_ses/analysis/02uvmr/flt_ses_cp/tmp/plink/ses_cp/plink
+  --threads 1
+
+Hostname: XIANWY
+Working directory: D:\analysis
+Start time: Fri Dec 04 21:30:33 2026
+
+Random number seed: 1796391033
+32408 MB RAM detected; reserving 4096 MB for main workspace.
+8550156 variants loaded from .bim file.
+503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+D:/projects/flt_ses/analysis/02uvmr/flt_ses_cp/tmp/plink/ses_cp/plink.nosex .
+Using 1 thread.
+Before main variant filters, 503 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+8550156 variants and 503 people pass filters and QC.
+Note: No phenotypes present.
+Warning: 'rs150092096' is missing from the main dataset, and is a top variant.
+Warning: 'rs66886492' is missing from the main dataset, and is a top variant.
+Warning: 'rs9379900' is missing from the main dataset, and is a top variant.
+Warning: 'rs140077985' is missing from the main dataset, and is a top variant.
+Warning: 'rs13083396' is missing from the main dataset, and is a top variant.
+Warning: 'rs147881598' is missing from the main dataset, and is a top variant.
+Warning: 'rs114200269' is missing from the main dataset, and is a top variant.
+Warning: 'rs149533038' is missing from the main dataset, and is a top variant.
+Warning: 'rs67813630' is missing from the main dataset, and is a top variant.
+Warning: 'rs72841509' is missing from the main dataset, and is a top variant.
+Warning: 'rs2821244' is missing from the main dataset, and is a top variant.
+Warning: 'rs146746174' is missing from the main dataset, and is a top variant.
+Warning: 'rs117793085' is missing from the main dataset, and is a top variant.
+Warning: 'rs35354512' is missing from the main dataset, and is a top variant.
+Warning: 'rs141943637' is missing from the main dataset, and is a top variant.
+Warning: 'rs147866440' is missing from the main dataset, and is a top variant.
+Warning: 'rs112916880' is missing from the main dataset, and is a top variant.
+Warning: 'rs139605569' is missing from the main dataset, and is a top variant.
+Warning: 'rs115899777' is missing from the main dataset, and is a top variant.
+Warning: 'rs115446373' is missing from the main dataset, and is a top variant.
+Warning: 'rs76402167' is missing from the main dataset, and is a top variant.
+Warning: 'rs114781825' is missing from the main dataset, and is a top variant.
+Warning: 'rs138000262' is missing from the main dataset, and is a top variant.
+Warning: 'rs139415767' is missing from the main dataset, and is a top variant.
+Warning: 'rs10807009' is missing from the main dataset, and is a top variant.
+Warning: 'rs115321012' is missing from the main dataset, and is a top variant.
+Warning: 'rs9348715' is missing from the main dataset, and is a top variant.
+Warning: 'rs9761561' is missing from the main dataset, and is a top variant.
+Warning: 'rs114121835' is missing from the main dataset, and is a top variant.
+Warning: 'rs114125694' is missing from the main dataset, and is a top variant.
+Warning: 'rs117872782' is missing from the main dataset, and is a top variant.
+Warning: 'rs34713024' is missing from the main dataset, and is a top variant.
+Warning: 'rs141186521' is missing from the main dataset, and is a top variant.
+Warning: 'rs115916606' is missing from the main dataset, and is a top variant.
+Warning: 'rs146710164' is missing from the main dataset, and is a top variant.
+Warning: 'rs115409339' is missing from the main dataset, and is a top variant.
+Warning: 'rs114358333' is missing from the main dataset, and is a top variant.
+Warning: 'rs117819974' is missing from the main dataset, and is a top variant.
+Warning: 'rs2893928' is missing from the main dataset, and is a top variant.
+Warning: 'rs114552491' is missing from the main dataset, and is a top variant.
+Warning: 'rs113980774' is missing from the main dataset, and is a top variant.
+Warning: 'rs116159269' is missing from the main dataset, and is a top variant.
+Warning: 'rs116047089' is missing from the main dataset, and is a top variant.
+Warning: 'rs41293013' is missing from the main dataset, and is a top variant.
+Warning: 'rs116135663' is missing from the main dataset, and is a top variant.
+Warning: 'rs148876262' is missing from the main dataset, and is a top variant.
+Warning: 'rs112386288' is missing from the main dataset, and is a top variant.
+Warning: 'rs141611867' is missing from the main dataset, and is a top variant.
+Warning: 'rs147521434' is missing from the main dataset, and is a top variant.
+Warning: 'rs79829268' is missing from the main dataset, and is a top variant.
+Warning: 'rs142031197' is missing from the main dataset, and is a top variant.
+Warning: 'rs117873561' is missing from the main dataset, and is a top variant.
+Warning: 'rs145220970' is missing from the main dataset, and is a top variant.
+Warning: 'rs149070548' is missing from the main dataset, and is a top variant.
+Warning: 'rs114127385' is missing from the main dataset, and is a top variant.
+Warning: 'rs115715753' is missing from the main dataset, and is a top variant.
+Warning: 'rs147174833' is missing from the main dataset, and is a top variant.
+Warning: 'rs77535642' is missing from the main dataset, and is a top variant.
+Warning: 'rs116872109' is missing from the main dataset, and is a top variant.
+Warning: 'rs150676322' is missing from the main dataset, and is a top variant.
+Warning: 'rs117912945' is missing from the main dataset, and is a top variant.
+Warning: 'rs138357029' is missing from the main dataset, and is a top variant.
+Warning: 'rs146057332' is missing from the main dataset, and is a top variant.
+Warning: 'rs142586785' is missing from the main dataset, and is a top variant.
+--clump: 147 clumps formed from 13641 top variants.
+Results written to
+D:/projects/flt_ses/analysis/02uvmr/flt_ses_cp/tmp/plink/ses_cp/plink.clumped .
+
+End time: Fri Dec 04 21:30:38 2026

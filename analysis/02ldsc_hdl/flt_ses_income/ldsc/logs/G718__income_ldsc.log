@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz) began at: 2026-12-05 23:46:32.910417
+Reading in LD scores
+Read in summary statistics [1/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz
+Out of 1198688 SNPs, 1175924 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 148.949; 1175924 remain
+Read in summary statistics [2/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz
+Out of 1199260 SNPs, 1176306 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 471.5737; 1176306 remain
+          
+Estimating heritability [1/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2051
+Lambda GC: 1.184
+Intercept: 0.9986 (0.0072)
+Ratio: -0.0069 (0.0349)
+Total Observed Scale h2: 0.0706 (0.0048)
+h2 Z: 14.7
+     
+Calculating genetic covariance [2/3] for traits: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz
+1174306 SNPs remain after merging D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz summary statistics
+Results for genetic covariance between: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G718.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz
+Mean Z*Z: 0.1122
+Cross trait Intercept: 0.028 (0.0051)
+Total Observed Scale Genetic Covariance (g_cov): 0.0166 (0.0021)
+g_cov Z: 7.95
+g_cov P-value: 1.9136e-15
+          
+Estimating heritability [3/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__income.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.5339
+Lambda GC: 1.403
+Intercept: 0.9939 (0.0092)
+Ratio: -0.0114 (0.0172)
+Total Observed Scale h2: 0.0605 (0.0027)
+h2 Z: 22.8
+     
+      
+Genetic Correlation Results
+Genetic Correlation between G718 and income: 0.2543 (0.032)
+     
+     
+LDSC finished running at 2026-12-05 23:46:59.917669
+Running LDSC for all files took 0 minutes and 27 seconds
+     

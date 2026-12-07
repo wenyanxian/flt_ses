@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz) began at: 2026-12-06 05:36:20.39554
+Reading in LD scores
+Read in summary statistics [1/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz
+Out of 1198675 SNPs, 1175912 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.855; 1175912 remain
+Read in summary statistics [2/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz
+Out of 1206046 SNPs, 1182317 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 462.464; 1182317 remain
+          
+Estimating heritability [1/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1714
+Lambda GC: 1.1525
+Intercept: 1.0017 (0.0105)
+Ratio: 0.0099 (0.0611)
+Total Observed Scale h2: 0.0521 (0.0069)
+h2 Z: 7.51
+     
+Calculating genetic covariance [2/3] for traits: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz
+1175165 SNPs remain after merging D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz summary statistics
+Results for genetic covariance between: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G765.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz
+Mean Z*Z: 0.0338
+Cross trait Intercept: -0.0047 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): 0.0064 (0.0019)
+g_cov Z: 3.47
+g_cov P-value: 0.00052511
+          
+Estimating heritability [3/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__tdi.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.4302
+Lambda GC: 1.369
+Intercept: 1.1388 (0.0081)
+Ratio: 0.3227 (0.0189)
+Total Observed Scale h2: 0.0323 (0.0017)
+h2 Z: 19.2
+     
+      
+Genetic Correlation Results
+Genetic Correlation between G765 and tdi: 0.1569 (0.0452)
+     
+     
+LDSC finished running at 2026-12-06 05:36:48.992227
+Running LDSC for all files took 0 minutes and 28 seconds
+     

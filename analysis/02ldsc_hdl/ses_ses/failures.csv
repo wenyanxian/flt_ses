@@ -1,0 +1,17 @@
+method,trait1,trait2,error
+hdl,cp,cp,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,ea,ea,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,edu_age,edu_age,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,edu_degree,edu_degree,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,income,income,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,noncog,noncog,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,occupation,occupation,"Algorithm failed to converge after trying different initial values. 
+"
+hdl,tdi,tdi,"Algorithm failed to converge after trying different initial values. 
+"

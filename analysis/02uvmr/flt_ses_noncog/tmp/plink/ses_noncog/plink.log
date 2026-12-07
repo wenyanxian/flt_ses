@@ -1,0 +1,46 @@
+PLINK v1.9.0 64-bit (27 Sep 2026)
+Options in effect:
+  --bfile D:/data/ldref/opengwas/1kg.v3/EUR
+  --clump D:/projects/flt_ses/analysis/02uvmr/flt_ses_noncog/tmp/plink/ses_noncog/plink.tsv
+  --clump-kb 10000
+  --clump-p1 5e-08
+  --clump-p2 1
+  --clump-r2 0.001
+  --memory 4096
+  --out D:/projects/flt_ses/analysis/02uvmr/flt_ses_noncog/tmp/plink/ses_noncog/plink
+  --threads 1
+
+Hostname: XIANWY
+Working directory: D:\analysis
+Start time: Fri Dec 04 21:30:33 2026
+
+Random number seed: 1796391033
+32408 MB RAM detected; reserving 4096 MB for main workspace.
+8550156 variants loaded from .bim file.
+503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+D:/projects/flt_ses/analysis/02uvmr/flt_ses_noncog/tmp/plink/ses_noncog/plink.nosex
+.
+Using 1 thread.
+Before main variant filters, 503 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+8550156 variants and 503 people pass filters and QC.
+Note: No phenotypes present.
+Warning: 'rs144211745' is missing from the main dataset, and is a top variant.
+Warning: 'rs149388640' is missing from the main dataset, and is a top variant.
+Warning: 'rs148026197' is missing from the main dataset, and is a top variant.
+Warning: 'rs114047674' is missing from the main dataset, and is a top variant.
+Warning: 'rs143664747' is missing from the main dataset, and is a top variant.
+Warning: 'rs151321763' is missing from the main dataset, and is a top variant.
+Warning: 'rs78585194' is missing from the main dataset, and is a top variant.
+Warning: 'rs150092096' is missing from the main dataset, and is a top variant.
+Warning: 'rs140452343' is missing from the main dataset, and is a top variant.
+Warning: 'rs146610364' is missing from the main dataset, and is a top variant.
+Warning: 'rs141994971' is missing from the main dataset, and is a top variant.
+--clump: 51 clumps formed from 3242 top variants.
+Results written to
+D:/projects/flt_ses/analysis/02uvmr/flt_ses_noncog/tmp/plink/ses_noncog/plink.clumped
+.
+
+End time: Fri Dec 04 21:30:38 2026

@@ -1,0 +1,10 @@
+trait_key,N,fill_enabled
+ses/edu_age,307897,TRUE
+ses/edu_degree,470941,TRUE
+ses/occupation,279644,TRUE
+ses/income,497413,TRUE
+ses/tdi,462464,TRUE
+ses/ea,766345,TRUE
+ses/cp,257828,TRUE
+ses/cog,257700,TRUE
+ses/noncog,510795,TRUE

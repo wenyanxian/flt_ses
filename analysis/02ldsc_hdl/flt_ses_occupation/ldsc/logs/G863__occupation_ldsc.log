@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz) began at: 2026-12-06 15:18:55.971903
+Reading in LD scores
+Read in summary statistics [1/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz
+Out of 1163836 SNPs, 1157226 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 159.098144333333; 1157226 remain
+Read in summary statistics [2/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz
+Out of 1162035 SNPs, 1140028 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 279.644; 1140028 remain
+          
+Estimating heritability [1/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.3706
+Lambda GC: 1.2949
+Intercept: 0.9987 (0.0083)
+Ratio: -0.0034 (0.0224)
+Total Observed Scale h2: 0.1191 (0.0059)
+h2 Z: 20.1
+     
+Calculating genetic covariance [2/3] for traits: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz
+1116989 SNPs remain after merging D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz summary statistics
+Results for genetic covariance between: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G863.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz
+Mean Z*Z: -0.1
+Cross trait Intercept: -0.0109 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): -0.0197 (0.0031)
+g_cov Z: -6.41
+g_cov P-value: 1.4898e-10
+          
+Estimating heritability [3/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__occupation.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.6631
+Lambda GC: 1.5192
+Intercept: 1.0436 (0.0101)
+Ratio: 0.0657 (0.0153)
+Total Observed Scale h2: 0.1105 (0.0043)
+h2 Z: 25.6
+     
+      
+Genetic Correlation Results
+Genetic Correlation between G863 and occupation: -0.1722 (0.0269)
+     
+     
+LDSC finished running at 2026-12-06 15:19:21.804338
+Running LDSC for all files took 0 minutes and 25 seconds
+     

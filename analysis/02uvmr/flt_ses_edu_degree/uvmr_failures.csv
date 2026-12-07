@@ -1,0 +1,10 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G710,ses/edu_degree,forward,flt/G710,ses/edu_degree,24,ses/edu_degree,uvmr,G710,edu_degree,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G713,ses/edu_degree,forward,flt/G713,ses/edu_degree,27,ses/edu_degree,uvmr,G713,edu_degree,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G715,ses/edu_degree,forward,flt/G715,ses/edu_degree,29,ses/edu_degree,uvmr,G715,edu_degree,flt,ses,26,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G839,ses/edu_degree,forward,flt/G839,ses/edu_degree,153,ses/edu_degree,uvmr,G839,edu_degree,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G844,ses/edu_degree,forward,flt/G844,ses/edu_degree,158,ses/edu_degree,uvmr,G844,edu_degree,flt,ses,202,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G858,ses/edu_degree,forward,flt/G858,ses/edu_degree,172,ses/edu_degree,uvmr,G858,edu_degree,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G866,ses/edu_degree,forward,flt/G866,ses/edu_degree,180,ses/edu_degree,uvmr,G866,edu_degree,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G869,ses/edu_degree,forward,flt/G869,ses/edu_degree,183,ses/edu_degree,uvmr,G869,edu_degree,flt,ses,34,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G871,ses/edu_degree,forward,flt/G871,ses/edu_degree,185,ses/edu_degree,uvmr,G871,edu_degree,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.

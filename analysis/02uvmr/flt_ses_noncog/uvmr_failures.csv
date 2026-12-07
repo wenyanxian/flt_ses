@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G710,ses/noncog,forward,flt/G710,ses/noncog,24,ses/noncog,uvmr,G710,noncog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G713,ses/noncog,forward,flt/G713,ses/noncog,27,ses/noncog,uvmr,G713,noncog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G715,ses/noncog,forward,flt/G715,ses/noncog,29,ses/noncog,uvmr,G715,noncog,flt,ses,26,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G744,ses/noncog,forward,flt/G744,ses/noncog,58,ses/noncog,uvmr,G744,noncog,flt,ses,1126,4,4,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G800,ses/noncog,forward,flt/G800,ses/noncog,114,ses/noncog,uvmr,G800,noncog,flt,ses,12,2,2,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G839,ses/noncog,forward,flt/G839,ses/noncog,153,ses/noncog,uvmr,G839,noncog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G844,ses/noncog,forward,flt/G844,ses/noncog,158,ses/noncog,uvmr,G844,noncog,flt,ses,202,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G858,ses/noncog,forward,flt/G858,ses/noncog,172,ses/noncog,uvmr,G858,noncog,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G861,ses/noncog,forward,flt/G861,ses/noncog,175,ses/noncog,uvmr,G861,noncog,flt,ses,760,4,4,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G866,ses/noncog,forward,flt/G866,ses/noncog,180,ses/noncog,uvmr,G866,noncog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G869,ses/noncog,forward,flt/G869,ses/noncog,183,ses/noncog,uvmr,G869,noncog,flt,ses,34,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G871,ses/noncog,forward,flt/G871,ses/noncog,185,ses/noncog,uvmr,G871,noncog,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.

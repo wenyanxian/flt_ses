@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz) began at: 2026-12-05 21:53:58.451486
+Reading in LD scores
+Read in summary statistics [1/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz
+Out of 1198657 SNPs, 1175893 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 155.103; 1175893 remain
+Read in summary statistics [2/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz
+Out of 1205293 SNPs, 1181110 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 454.813; 1181110 remain
+          
+Estimating heritability [1/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1964
+Lambda GC: 1.1734
+Intercept: 1.007 (0.0074)
+Ratio: 0.0354 (0.0377)
+Total Observed Scale h2: 0.0615 (0.0048)
+h2 Z: 12.8
+     
+Calculating genetic covariance [2/3] for traits: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz
+1175643 SNPs remain after merging D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz summary statistics
+Results for genetic covariance between: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G705.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz
+Mean Z*Z: 0.2233
+Cross trait Intercept: 0.0644 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.0316 (0.0029)
+g_cov Z: 10.9
+g_cov P-value: 1.1283e-27
+          
+Estimating heritability [3/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_degree.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.3387
+Lambda GC: 2.0012
+Intercept: 1.0829 (0.014)
+Ratio: 0.0619 (0.0105)
+Total Observed Scale h2: 0.1405 (0.0045)
+h2 Z: 31.3
+     
+      
+Genetic Correlation Results
+Genetic Correlation between G705 and edu_degree: 0.34 (0.0312)
+     
+     
+LDSC finished running at 2026-12-05 21:54:24.102596
+Running LDSC for all files took 0 minutes and 25 seconds
+     

@@ -1,0 +1,19 @@
+group,trait,rows,study_total_N,missing_N_before,filled_N,existing_positive_N,invalid_N,missing_N_after,N_source
+ses,cog,7301490,257700,7301490,7301490,0,0,0,per-SNP where available; study total N approximation for missing
+ses,cp,10093382,257828,10093382,10093382,0,0,0,per-SNP where available; study total N approximation for missing
+ses,ea,10096299,766345,10096299,10096299,0,0,0,per-SNP where available; study total N approximation for missing
+ses,edu_age,9751480,307897,0,0,9751480,0,0,input N
+ses,edu_degree,11976736,470941,0,0,11976736,0,0,input N
+ses,income,11494812,497413,0,0,11494812,0,0,input N
+ses,noncog,7301490,510795,7301490,7301490,0,0,0,per-SNP where available; study total N approximation for missing
+ses,occupation,11995919,279644,0,0,11995919,0,0,input N
+ses,tdi,9846435,462464,0,0,9846435,0,0,input N
+ses,cog,7301490,257700,7301490,7301490,0,0,0,per-SNP where available; study total N approximation for missing
+ses,cp,10093382,257828,10093382,10093382,0,0,0,per-SNP where available; study total N approximation for missing
+ses,ea,10096299,766345,10096299,10096299,0,0,0,per-SNP where available; study total N approximation for missing
+ses,edu_age,9751480,307897,0,0,9751480,0,0,input N
+ses,edu_degree,11976736,470941,0,0,11976736,0,0,input N
+ses,income,11494812,497413,0,0,11494812,0,0,input N
+ses,noncog,7301490,510795,7301490,7301490,0,0,0,per-SNP where available; study total N approximation for missing
+ses,occupation,11995919,279644,0,0,11995919,0,0,input N
+ses,tdi,9846435,462464,0,0,9846435,0,0,input N

@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz) began at: 2026-12-06 11:23:41.478516
+Reading in LD scores
+Read in summary statistics [1/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz
+Out of 1198675 SNPs, 1175912 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.425; 1175912 remain
+Read in summary statistics [2/2] from: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz
+Out of 1204901 SNPs, 1182105 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 307.897; 1182105 remain
+          
+Estimating heritability [1/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2193
+Lambda GC: 1.1893
+Intercept: 0.9988 (0.0069)
+Ratio: -0.0053 (0.0317)
+Total Observed Scale h2: 0.0719 (0.0045)
+h2 Z: 15.9
+     
+Calculating genetic covariance [2/3] for traits: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz
+1175124 SNPs remain after merging D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz summary statistics
+Results for genetic covariance between: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/flt__G820.sumstats.gz and D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz
+Mean Z*Z: 0.2066
+Cross trait Intercept: 0.0477 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): 0.0369 (0.0027)
+g_cov Z: 13.8
+g_cov P-value: 1.6846e-43
+          
+Estimating heritability [3/3] for: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz
+Heritability Results for trait: D:/用户/sph-xwy/projects/flt_ses/analysis/02ldsc_hdl/ldsc/ses__edu_age.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.575
+Lambda GC: 1.4921
+Intercept: 1.0965 (0.0097)
+Ratio: 0.1678 (0.0169)
+Total Observed Scale h2: 0.0798 (0.0037)
+h2 Z: 21.5
+     
+      
+Genetic Correlation Results
+Genetic Correlation between G820 and edu_age: 0.4869 (0.0352)
+     
+     
+LDSC finished running at 2026-12-06 11:24:09.503035
+Running LDSC for all files took 0 minutes and 28 seconds
+     

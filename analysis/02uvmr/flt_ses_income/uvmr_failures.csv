@@ -1,0 +1,10 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G710,ses/income,forward,flt/G710,ses/income,24,ses/income,uvmr,G710,income,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G713,ses/income,forward,flt/G713,ses/income,27,ses/income,uvmr,G713,income,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G715,ses/income,forward,flt/G715,ses/income,29,ses/income,uvmr,G715,income,flt,ses,26,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G839,ses/income,forward,flt/G839,ses/income,153,ses/income,uvmr,G839,income,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G844,ses/income,forward,flt/G844,ses/income,158,ses/income,uvmr,G844,income,flt,ses,202,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G858,ses/income,forward,flt/G858,ses/income,172,ses/income,uvmr,G858,income,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G866,ses/income,forward,flt/G866,ses/income,180,ses/income,uvmr,G866,income,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G869,ses/income,forward,flt/G869,ses/income,183,ses/income,uvmr,G869,income,flt,ses,34,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G871,ses/income,forward,flt/G871,ses/income,185,ses/income,uvmr,G871,income,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.

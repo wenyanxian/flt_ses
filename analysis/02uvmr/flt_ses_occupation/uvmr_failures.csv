@@ -1,0 +1,8 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G703,ses/occupation,forward,flt/G703,ses/occupation,17,ses/occupation,uvmr,G703,occupation,flt,ses,198,1,1,0,,failed,No exposure instruments matched in the outcome GWAS.
+flt/G710,ses/occupation,forward,flt/G710,ses/occupation,24,ses/occupation,uvmr,G710,occupation,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G713,ses/occupation,forward,flt/G713,ses/occupation,27,ses/occupation,uvmr,G713,occupation,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G839,ses/occupation,forward,flt/G839,ses/occupation,153,ses/occupation,uvmr,G839,occupation,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G858,ses/occupation,forward,flt/G858,ses/occupation,172,ses/occupation,uvmr,G858,occupation,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G866,ses/occupation,forward,flt/G866,ses/occupation,180,ses/occupation,uvmr,G866,occupation,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.
+flt/G871,ses/occupation,forward,flt/G871,ses/occupation,185,ses/occupation,uvmr,G871,occupation,flt,ses,0,0,0,,,failed,No significant exposure SNPs at the configured P threshold.

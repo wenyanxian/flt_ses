@@ -1,0 +1,9 @@
+# inputs: list(version = 3L, paths = c("D:/data/gwas/flt/common/G757/gwas/G757.gz", "D:/software/windows/plink/plink.exe", "D:/data/ldref/opengwas/1kg.v3/EUR.bed", "D:/data/ldref/opengwas/1kg.v3/EUR.bim", "D:/data/ldref/opengwas/1kg.v3/EUR.fam"), size = c(244346600, 37001257, 1077319659, 242482037, 12575), mtime = c(1793628774.4881058, 1790478090, 1588884727, 1588884729, 1588884727), p_cut = 4.9999999999999998e-08, clump_kb = 10000, clump_r2 = 0.001)
+# n_significant=174
+# n_clumped=5
+SNP	CHR	EA	NEA	BETA	SE	P	EAF	N
+"rs12701951"	7	"A"	"G"	-0.032492	0.005935	4.4e-08	0.3668	159447
+"rs7494770"	14	"C"	"T"	0.04707	0.00854	3.57e-08	0.8679	159447
+"rs56094641"	16	"G"	"A"	0.035475	0.005829	1.18e-09	0.4054	159447
+"rs4420638"	19	"G"	"A"	-0.051359	0.007398	3.92e-12	0.1837	159447
+"rs838133"	19	"G"	"A"	0.042345	0.005909	7.85e-13	0.5493	159447
